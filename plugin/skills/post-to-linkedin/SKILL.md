@@ -1,5 +1,7 @@
 ---
 name: post-to-linkedin
+metadata:
+  internal: true
 description: Write, post or schedule a LinkedIn post with Linqyou. Use when the person asks to post something on LinkedIn, turn an idea, note, win or update into a LinkedIn post, share news on LinkedIn, or schedule a LinkedIn post for later.
 ---
 

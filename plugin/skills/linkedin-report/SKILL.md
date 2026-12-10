@@ -1,5 +1,7 @@
 ---
 name: linkedin-report
+metadata:
+  internal: true
 description: Build a report, chart or summary of the person's own LinkedIn results with Linqyou's report guide, from their LinkedIn data that Linqyou reads for them (EU/EEA members) and, for impressions, followers or demographics, the analytics export LinkedIn lets them download (the .xlsx from Analytics → Export). Use when someone asks how their LinkedIn posts are doing, for a LinkedIn report, dashboard or chart, or attaches a LinkedIn analytics export.
 ---
 

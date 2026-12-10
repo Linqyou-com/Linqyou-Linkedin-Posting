@@ -1,5 +1,7 @@
 ---
 name: make-carousel
+metadata:
+  internal: true
 description: Make a LinkedIn slide deck (carousel) in the person's own style with Linqyou, drawn in code (Pillow) as one PDF for a LinkedIn document post, and attach it to the post. Use when someone asks for a carousel, slide deck, slides, swipe post or PDF post for LinkedIn.
 ---
 

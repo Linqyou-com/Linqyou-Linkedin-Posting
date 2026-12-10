@@ -1,5 +1,7 @@
 ---
 name: make-post-media
+metadata:
+  internal: true
 description: Make the images for a LinkedIn post with Linqyou, in the person's own style, drawn in code (Pillow), never with an image generation model, one image or a set of several, and add them to the post. Use when someone asks for an image, graphic, visual, quote card or chart image for a LinkedIn post. For a slide deck or carousel use make-carousel; for a checklist or one-pager PDF use make-document. Video is not offered.
 ---
 

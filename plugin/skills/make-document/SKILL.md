@@ -1,5 +1,7 @@
 ---
 name: make-document
+metadata:
+  internal: true
 description: Make a short PDF document for a LinkedIn post (a checklist, one-pager, framework or template) in the person's own style with Linqyou, drawn in code (Pillow), and attach it as a LinkedIn document post. Use when someone asks for a checklist, one-pager, cheat sheet, framework, template or a PDF to share on LinkedIn.
 ---
 

@@ -1,5 +1,7 @@
 ---
 name: linkedin-connection
+metadata:
+  internal: true
 description: Check whether the person's LinkedIn is still connected to Linqyou, for posting and for their LinkedIn data. Use when they ask if LinkedIn is connected or working, when a Linqyou tool fails with a connection, expired or reconnect error, or before the first post in a conversation.
 ---
 

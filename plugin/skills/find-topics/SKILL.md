@@ -1,5 +1,7 @@
 ---
 name: find-topics
+metadata:
+  internal: true
 description: Find things to post about on LinkedIn from the person's own work, using what the assistant already knows (this chat, earlier conversations, notes, documents, connected tools and their past LinkedIn posts) and Linqyou's topics guide (content pillars, where topics hide, permission checks). Use when someone does not know what to post, wants LinkedIn post ideas or topics, asks for a content plan or pillars, or says "what should I write about?".
 ---
 

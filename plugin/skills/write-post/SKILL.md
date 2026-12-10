@@ -1,5 +1,7 @@
 ---
 name: write-post
+metadata:
+  internal: true
 description: Write or improve a LinkedIn post with the person, in their own words and only from facts they give, with Linqyou's writing guide (structure, openings, and the slop stop that removes AI tells and engagement bait). Use when someone wants to write, draft, rewrite, shorten or improve a LinkedIn post, turn notes or an idea into a post, or make a draft "sound more like me".
 ---
 

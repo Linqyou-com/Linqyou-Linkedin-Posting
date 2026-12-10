@@ -1,5 +1,7 @@
 ---
 name: plan-my-week
+metadata:
+  internal: true
 description: Plan several LinkedIn posts for the coming week or days with Linqyou. Use when the person wants a posting plan, a LinkedIn content calendar, ideas for this week's posts, or to write and schedule a batch of LinkedIn posts.
 ---
 
