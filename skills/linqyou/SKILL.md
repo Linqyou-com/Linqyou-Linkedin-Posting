@@ -27,8 +27,8 @@ Then, with their yes:
    it prints. Signing in with LinkedIn creates the free account.
 2. **Without a terminal** (Claude or ChatGPT in the browser or app): give them https://linqyou.com/connect, which
    adds Linqyou in one click.
-3. After they say they are signed in, they may need to restart the assistant. Then call `check_connection` before
-   anything else.
+3. New tools load after a restart: the person restarts the assistant, then signs in with LinkedIn when it asks (in
+   Claude Code: `/mcp` → linqyou). After that, call `check_connection` before anything else.
 
 ## Rules
 
