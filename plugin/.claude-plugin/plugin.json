@@ -1,0 +1,25 @@
+{
+  "name": "linqyou",
+  "version": "0.4.0",
+  "description": "Post and schedule to LinkedIn from Claude with Linqyou. You approve the exact text of every post; nothing goes out on its own.",
+  "author": {
+    "name": "Linqyou",
+    "url": "https://linqyou.com"
+  },
+  "homepage": "https://linqyou.com",
+  "repository": "https://github.com/Linqyou-com/Linqyou-Linkedin-Posting",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "linkedin",
+    "posting",
+    "scheduling",
+    "writing"
+  ],
+  "privacyPolicyUrl": "https://linqyou.com/privacy",
+  "network": {
+    "hosts": [
+      "linqyou.com"
+    ]
+  }
+}
